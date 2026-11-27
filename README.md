@@ -4,6 +4,10 @@
 
 一个面向质谱工作者的高精度分子量计算工具：输入分子式，一键计算精确质量（Exact Mass）与各加合离子 m/z，支持批量处理与 CSV 导出。
 
+![软件界面](docs/screenshot.png)
+
+**不想装 Python？** 前往 [Releases](../../releases/latest) 下载免安装版 `MWCalculator.exe`（Windows）。
+
 ## ✨ 特性
 
 - **NIST 权威数据源**：92 种元素的精确原子质量来自 NIST Atomic Weights and Isotopic Compositions，电子质量采用 CODATA 2018 推荐值（0.000548579909 Da）
